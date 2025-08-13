@@ -6,12 +6,12 @@ import CreateArea from "./CreateArea";
 
 function App() {
   const [notes, setNotes] = useState(() => {
-    // Load from sessionStorage on first render
+ 
     const savedNotes = sessionStorage.getItem("notes");
     return savedNotes ? JSON.parse(savedNotes) : [];
   });
 
-  // Save to sessionStorage whenever notes change
+  
   useEffect(() => {
     sessionStorage.setItem("notes", JSON.stringify(notes));
   }, [notes]);
