@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/keeper-completed/static/css/main.63f38a68.chunk.css",
+    "main.js": "/keeper-completed/static/js/main.2e947298.chunk.js",
+    "main.js.map": "/keeper-completed/static/js/main.2e947298.chunk.js.map",
+    "runtime-main.js": "/keeper-completed/static/js/runtime-main.e0426625.js",
+    "runtime-main.js.map": "/keeper-completed/static/js/runtime-main.e0426625.js.map",
+    "static/js/2.72771c62.chunk.js": "/keeper-completed/static/js/2.72771c62.chunk.js",
+    "static/js/2.72771c62.chunk.js.map": "/keeper-completed/static/js/2.72771c62.chunk.js.map",
+    "index.html": "/keeper-completed/index.html",
+    "precache-manifest.c598743e6cfb2ae76c98d2dda98e5513.js": "/keeper-completed/precache-manifest.c598743e6cfb2ae76c98d2dda98e5513.js",
+    "service-worker.js": "/keeper-completed/service-worker.js",
+    "static/css/main.63f38a68.chunk.css.map": "/keeper-completed/static/css/main.63f38a68.chunk.css.map"
+  },
+  "entrypoints": [
+    "static/js/runtime-main.e0426625.js",
+    "static/js/2.72771c62.chunk.js",
+    "static/css/main.63f38a68.chunk.css",
+    "static/js/main.2e947298.chunk.js"
+  ]
+}

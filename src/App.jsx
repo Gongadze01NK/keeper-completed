@@ -1,17 +1,15 @@
 import React, { useState, useEffect } from "react";
-import Header from "./Header";
-import Footer from "./Footer";
-import Note from "./Note";
-import CreateArea from "./CreateArea";
+import Header from "./components/Header";
+import Footer from "./components/Footer";
+import Note from "./components/Note";
+import CreateArea from "./components/CreateArea";
 
 function App() {
   const [notes, setNotes] = useState(() => {
- 
     const savedNotes = sessionStorage.getItem("notes");
     return savedNotes ? JSON.parse(savedNotes) : [];
   });
 
-  
   useEffect(() => {
     sessionStorage.setItem("notes", JSON.stringify(notes));
   }, [notes]);
