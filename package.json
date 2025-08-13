@@ -1,5 +1,5 @@
 {
-  "name": "keeper-part-3-completed",
+  "name": "keeper-completed",
   "version": "1.0.0",
   "description": "",
   "keywords": [],
@@ -10,14 +10,18 @@
     "react-scripts": "3.2.0"
   },
   "devDependencies": {
-    "typescript": "3.3.3"
+    "typescript": "3.3.3",
+    "gh-pages": "^6.1.1"
   },
   "scripts": {
     "start": "react-scripts start",
     "build": "react-scripts build",
     "test": "react-scripts test --env=jsdom",
-    "eject": "react-scripts eject"
+    "eject": "react-scripts eject",
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build"
   },
+  "homepage": "https://Gongadze01NK.github.io/keeper-completed",
   "browserslist": [
     ">0.2%",
     "not dead",
